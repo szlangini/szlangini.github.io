@@ -168,12 +168,13 @@
 
   .role-block {
     max-width: 36rem;
-    font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+    font-size: clamp(0.95rem, 1.3vw, 1.05rem);
     line-height: 1.55;
     color: var(--ink-2);
     margin: 0 0 2rem 0;
   }
   .role-block strong { color: var(--ink); font-weight: 600; }
+  .role-block.bio { margin-bottom: 1.15rem; max-width: 38rem; }
 
   .hero-meta {
     display: flex;
@@ -613,6 +614,7 @@
     }
     .portrait-wrap { width: 130px; order: -1; }
     .topbar nav { display: none; }
+    .role-block br { display: none; }
   }
 </style>
 </head>
@@ -624,7 +626,7 @@
       <nav aria-label="Sections">
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="#industry">Industry</a>
+        <a href="#industry">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -635,9 +637,10 @@
       <div>
         <p class="eyebrow">PhD Student · Cambridge</p>
         <h1 class="name">Jan&nbsp;Vincent<br/>Szlang<span class="mark">.</span></h1>
-        <p class="role-block">I'm a PhD student at the University of Cambridge, in the Systems Group of the Department of Computer Science and Technology, advised by
-Prof Evangelia Kalyvianaki.
-I work on understanding analytical data processing systems better.</p>
+        <p class="role-block bio">I'm a PhD student at the <a href="https://www.cam.ac.uk/">University of Cambridge</a>,<br/>
+in the <a href="https://www.cst.cam.ac.uk/research/themes/systems-and-networking">Systems Group</a> of the <a href="https://www.cst.cam.ac.uk/">Department of Computer Science &amp; Technology</a>,<br/>
+advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyvianaki</a> and <a href="https://martin.kleppmann.com/">Prof Martin Kleppmann</a>.</p>
+        <p class="role-block">I work on understanding analytical data processing systems better.</p>
         <div class="hero-meta">
           <span class="k">Previously</span>
           <span>Snowflake</span>
@@ -713,8 +716,15 @@ I work on understanding analytical data processing systems better.</p>
       </section>
 
       <section id="industry">
-        <p class="sec-label"><span class="num">03</span> Industry</p>
+        <p class="sec-label"><span class="num">03</span> Experience</p>
         <ul class="roles">
+          <li>
+            <span class="who">ARIA<br/>Cambridge</span>
+            <div>
+              <h3>Research Assistant, Coln</h3>
+              <p>Building the query execution of <a href="https://github.com/coln-project/Coln">Coln</a>, a data-oriented proof assistant that blends aspects of databases, proof assistants, and version control, within ARIA's <a href="https://www.aria.org.uk/opportunity-spaces/mathematics-for-safe-ai/safeguarded-ai">Safeguarded AI</a> programme.</p>
+            </div>
+          </li>
           <li>
             <span class="who">Snowflake<br/>Berlin</span>
             <div>
