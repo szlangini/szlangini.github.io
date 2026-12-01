@@ -640,7 +640,7 @@
         <p class="role-block bio">I'm a PhD student at the <a href="https://www.cam.ac.uk/">University of Cambridge</a>,<br/>
 in the <a href="https://www.cst.cam.ac.uk/research/themes/systems-and-networking">Systems Group</a> of the <a href="https://www.cst.cam.ac.uk/">Department of Computer Science &amp; Technology</a>,<br/>
 advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyvianaki</a> and <a href="https://martin.kleppmann.com/">Prof Martin Kleppmann</a>.</p>
-        <p class="role-block">I work on understanding analytical data processing systems better.</p>
+        <p class="role-block">I study what analytical database systems actually run in production, and how benchmarks and engine design should follow from it.</p>
         <div class="hero-meta">
           <span class="k">Previously</span>
           <span>Snowflake</span>
@@ -665,7 +665,7 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
         <p class="sec-label"><span class="num">01</span> Research</p>
         <h2 class="wi-display">We build, test, and select analytical engines based on assumptions about what they will actually run. <em>Workload Intelligence</em> replaces those assumptions with evidence.</h2>
         <p class="wi-body" style="margin-top: 2rem;">
-          I characterise analytical workloads systematically: at the level of the data they touch, the queries that run over it, and the deployments they live in. Grouping those characterisations into recurring types gives the field a shared vocabulary. For researchers, it clarifies which problems are worth working on. For industry, it turns production data into implementation decisions. For practitioners, it grounds OLAP engine choice in evidence.
+          I characterise analytical workloads systematically: at the level of the data they touch, the queries that run over it, and the deployments they live in. Grouping those characterisations into recurring types gives the field a shared vocabulary. For researchers, it clarifies which problems are worth working on. For engine builders, it turns production data into implementation decisions. For users, it grounds the choice of an OLAP engine in evidence.
         </p>
 
         <ul class="threads" style="margin-top: 2.5rem;">
@@ -673,14 +673,14 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
             <span class="t-num">Thread<br/>01</span>
             <div>
               <h3>Do our benchmarks still reflect production?</h3>
-              <p>The benchmarks the field leans on were designed before today's production workloads existed. When the benchmark drifts away from what production systems actually do, research optimises for the wrong thing. I work on closing that alignment gap, and on the measurement tools that tell us whether it holds.</p>
+              <p>The benchmarks the field leans on were designed before today's production workloads existed. When the benchmark drifts away from what production systems actually do, research optimises for the wrong thing. Our Snowflake study (PVLDB 2025) measured that gap on 667M production queries; Prod-DS (PVLDB 2027) closes it by extending TPC-DS with production-grounded complexity, and WorkloadLens measures how well any benchmark covers production.</p>
             </div>
           </li>
           <li>
             <span class="t-num">Thread<br/>02</span>
             <div>
               <h3>Workloads have fingerprints. Engines should match them.</h3>
-              <p>Different analytical use cases leave fingerprints in the shape of their data and the queries that run over it. Different fingerprints justify different hardware, algorithms, and engines. I study how to characterise different use cases, and how to map their workloads to design decisions.</p>
+              <p>Analytical use cases leave fingerprints in the shape of their data and queries, and distinct fingerprints justify distinct hardware, algorithms, and engines. I study how to characterise these use cases and map their workloads to design decisions.</p>
             </div>
           </li>
           <li>
@@ -696,6 +696,14 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
       <section id="publications">
         <p class="sec-label"><span class="num">02</span> Publications</p>
         <ul class="pubs">
+          <li>
+            <p class="venue"><strong>PVLDB</strong> 2027</p>
+            <div>
+              <h3><a class="pub-title" href="https://github.com/prod-ds">Scaling Analytical Benchmarks to Production Complexity: A Data- and Query-Centric Extension to TPC-DS</a></h3>
+              <p class="authors"><span class="me">Jan Vincent Szlang</span>, Sebastian Breß, Evangelia Kalyvianaki.</p>
+              <p class="pub-links"><a href="https://github.com/prod-ds">Code &amp; data ↗</a></p>
+            </div>
+          </li>
           <li>
             <p class="venue"><strong>PVLDB</strong> 2025</p>
             <div>
@@ -729,7 +737,7 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
             <span class="who">Snowflake<br/>Berlin</span>
             <div>
               <h3>Query Processing Engineer</h3>
-              <p>Built a vectorised expression framework. Co-authored the PVLDB 2025 paper analysing ~600M production BI queries. Profiled performance-critical code down to assembly.</p>
+              <p>Built a vectorised expression framework. Led the PVLDB 2025 study (first author) analysing 667M production BI queries. Profiled performance-critical code down to assembly.</p>
             </div>
           </li>
           <li>
@@ -783,7 +791,7 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
         <p class="rail-label">Projects</p>
         <ul class="proj-list">
           <li>
-            <a href="https://github.com/szlangini/WorkloadLens">
+            <a href="https://github.com/prod-ds/WorkloadLens">
               <span>
                 <span class="proj-name">WorkloadLens</span>
                 <span class="desc">Open-source static analyser for SQL query corpora at production scale.</span>
@@ -792,13 +800,13 @@ advised by <a href="https://www.cst.cam.ac.uk/people/ek264">Prof Evangelia Kalyv
             </a>
           </li>
           <li>
-            <div style="display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:baseline;">
+            <a href="https://github.com/prod-ds/prod-ds-kit">
               <span>
                 <span class="proj-name">Prod-DS</span>
-                <span class="desc">A production-aligned extension of TPC-DS.</span>
+                <span class="desc">A production-aligned extension of TPC-DS (PVLDB 2027).</span>
               </span>
-              <span class="proj-meta">Submitted</span>
-            </div>
+              <span class="arrow" aria-hidden="true">↗</span>
+            </a>
           </li>
         </ul>
       </section>
